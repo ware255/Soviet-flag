@@ -17,7 +17,7 @@ gccインストールしてる方は以下の方法でコンパイルしてく�
 ```
 clangインストールしてる方は(ry
 ```
-> clang Soviet-flang.c -o Soviet-flag
+> clang Soviet-flag.c -o Soviet-flag
 ```
 ### Linux
 gccインストールしてる方は(ry
@@ -26,7 +26,7 @@ $ gcc Soviet-flag.c -o Soviet-flag
 ```
 clangインストールしてる方は(ry
 ```
-$ clang Soviet-flang.c -o Soviet-flag
+$ clang Soviet-flag.c -o Soviet-flag
 ```
 
 ## 実行方法
